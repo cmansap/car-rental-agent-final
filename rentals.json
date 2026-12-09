@@ -1,0 +1,1 @@
+{"R1001":{"customer_id":"C101","status":"active","daily_rate":60,"return_date":"2027-01-10"},"R1002":{"customer_id":"C101","status":"reserved","daily_rate":80,"return_date":"2027-01-15"},"R1003":{"customer_id":"C999","status":"active","daily_rate":50,"return_date":"2027-01-10"}}
